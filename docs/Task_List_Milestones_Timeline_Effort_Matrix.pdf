@@ -1,0 +1,9681 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<<
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Author (Joshua Jerin and Krrish Thakku Suresh)
+/CreationDate (D\07220261028231506\05300\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261028231506\05300\04700\047)
+/Subject (\050unspecified\051)
+/Title (Assignment 8 \205 Task List\054 Milestones\054 Timeline and Effort Matrix)
+/Trapped (\057False)
+>>
+endobj
+2 0 obj
+<<
+/Type /Pages
+/Count 8
+/Kids [ 4 0 R 10 0 R 12 0 R 14 0 R 16 0 R 18 0 R 20 0 R 22 0 R ]
+>>
+endobj
+3 0 obj
+<<
+/Type /Catalog
+/Pages 2 0 R
+>>
+endobj
+4 0 obj
+<<
+/Contents 5 0 R
+/MediaBox [ 0.0 0.0 841.889764 595.275591 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/CropBox [ 0.0 0.0 841.889764 595.275591 ]
+/TrimBox [ 0.0 0.0 841.889764 595.275591 ]
+/BleedBox [ 0.0 0.0 841.889764 595.275591 ]
+/ArtBox [ 0.0 0.0 841.889764 595.275591 ]
+/Parent 2 0 R
+>>
+endobj
+5 0 obj
+<<
+/Length 5829
+>>
+stream
+q
+0.97267253 0.0 0.0 0.97267253 35.7665586 0.0 cm
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+BT
+/F1 8 Tf
+9.6 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 43.2 28.8 Tm
+(World Action Models for Cross Embodiment Robot Control \174 Assignment 8 \174 Joshua Jerin and Krrish Thakku Suresh) Tj
+T*
+ET
+BT
+1 0 0 1 723.448 28.8 Tm
+(Page 1) Tj
+T*
+ET
+Q
+q
+1 0 0 1 49.2 542.4 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 20 Tf
+24 TL
+(World Action Models for Cross Embodiment Robot Control) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 538.4 cm
+Q
+q
+1 0 0 1 49.2 525.9 cm
+q
+BT
+1 0 0 1 0 3 Tm
+12.5 TL
+/F2 9.5 Tf
+0 0 0 rg
+(Assignment 8\072) Tj
+/F1 9.5 Tf
+( Task List\054 Milestones\054 Timeline and Effort Matrix \050covers Assignments \0435 and \0436\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 513.4 cm
+q
+BT
+1 0 0 1 0 3 Tm
+12.5 TL
+/F2 9.5 Tf
+0 0 0 rg
+(Team\072) Tj
+/F1 9.5 Tf
+( Joshua Jerin and Krrish Thakku Suresh  ) Tj
+(  ) Tj
+/F2 9.5 Tf
+(Advisor\072) Tj
+/F1 9.5 Tf
+( Huu Tri Nguyen  ) Tj
+(  ) Tj
+/F2 9.5 Tf
+(Course\072) Tj
+/F1 9.5 Tf
+( CS 5001 \057 CS 5002  ) Tj
+(  ) Tj
+/F2 9.5 Tf
+(Date\072) Tj
+/F1 9.5 Tf
+( October 28\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 507.4 cm
+Q
+q
+1 0 0 1 49.2 482.4 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 15.5 Tm
+/F1 9.5 Tf
+12.5 TL
+(Component \050C1\226C5\051\054 interface \050I1\226I10\051\054 gap \050G1\226G4\051 and review \050PR01\226PR06\051 IDs match D0\054 D1 and D2\056 Task IDs\054 names and owners are identical in the Task) Tj
+T*
+(List\054 Table 1\054 Table 2 and the work breakdown structure\056 Tasklist\056md in the repository root holds the same list\054 and the plan sources are in the Planning folder\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 459.4 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 15 Tf
+19 TL
+(1\056 Task List \050Assignment \0435\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 428.4 cm
+q
+BT
+1 0 0 1 0 15.5 Tm
+12.5 TL
+/F2 9.5 Tf
+0 0 0 rg
+(T1\056) Tj
+/F1 9.5 Tf
+( Research and select the pretrained model\054 robot arm\054 driver and action adapter for C2 Model and C5 Robot interface\054 and confirm them with the advisor \050closes) Tj
+T*
+(gap G1\051\056 Owner\072 Krrish\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 425.4 cm
+Q
+q
+1 0 0 1 49.2 400.4 cm
+q
+BT
+1 0 0 1 0 15.5 Tm
+12.5 TL
+/F2 9.5 Tf
+0 0 0 rg
+(T2\056) Tj
+/F1 9.5 Tf
+( Develop C1 Experiment setup validation \050validate\137setup over I1\051 and the privacy\137review gate\054 including the camera\055data retention checklist \050PR04\051\056 Owner\072) Tj
+T*
+(Joshua\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 397.4 cm
+Q
+q
+1 0 0 1 49.2 384.9 cm
+q
+BT
+1 0 0 1 0 3 Tm
+12.5 TL
+/F2 9.5 Tf
+0 0 0 rg
+(T3\056) Tj
+/F1 9.5 Tf
+( Obtain at least 50 demonstrations on the selected arm and register them through the C1 Experiment setup dataset manifest \050commit\137dataset\051\056 Owner\072 Joshua\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 381.9 cm
+Q
+q
+1 0 0 1 49.2 369.4 cm
+q
+BT
+1 0 0 1 0 3 Tm
+12.5 TL
+/F2 9.5 Tf
+0 0 0 rg
+(T4\056) Tj
+/F1 9.5 Tf
+( Develop the C2 Model adaptation job \050start\137adaptation over I2\054 train\137job\054 register\137checkpoint\051 and produce the first registered checkpoint\056 Owner\072 Krrish\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 366.4 cm
+Q
+q
+1 0 0 1 49.2 353.9 cm
+q
+BT
+1 0 0 1 0 3 Tm
+12.5 TL
+/F2 9.5 Tf
+0 0 0 rg
+(T5\056) Tj
+/F1 9.5 Tf
+( Develop C3 Simulation and evaluation in MuJoCo\072 validate\137robot and evaluate over I3 with the frozen evaluation specification\056 Owner\072 Krrish\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 350.9 cm
+Q
+q
+1 0 0 1 49.2 325.9 cm
+q
+BT
+1 0 0 1 0 15.5 Tm
+12.5 TL
+/F2 9.5 Tf
+0 0 0 rg
+(T6\056) Tj
+/F1 9.5 Tf
+( Validate the adapted checkpoint in C3 Simulation and evaluation against a matched single\055embodiment baseline and publish the I5 report with exposure labels) Tj
+T*
+(\050PR03\054 PR06\051\056 Owner\072 Krrish\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 322.9 cm
+Q
+q
+1 0 0 1 49.2 310.4 cm
+q
+BT
+1 0 0 1 0 3 Tm
+12.5 TL
+/F2 9.5 Tf
+0 0 0 rg
+(T7\056) Tj
+/F1 9.5 Tf
+( Develop C4 Motion safety check\137command and the bounded log writer over I4 and I7\054 with Hypothesis property tests\056 Owner\072 Joshua\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 307.4 cm
+Q
+q
+1 0 0 1 49.2 294.9 cm
+q
+BT
+1 0 0 1 0 3 Tm
+12.5 TL
+/F2 9.5 Tf
+0 0 0 rg
+(T8\056) Tj
+/F1 9.5 Tf
+( Develop the C4 Motion safety authorize\137trial gate\054 stop\137trial and the I9 command\055line tool\054 with the append\055only event record \050PR01\051\056 Owner\072 Joshua\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 291.9 cm
+Q
+q
+1 0 0 1 49.2 279.4 cm
+q
+BT
+1 0 0 1 0 3 Tm
+12.5 TL
+/F2 9.5 Tf
+0 0 0 rg
+(T9\056) Tj
+/F1 9.5 Tf
+( Develop the C5 Robot interface adapter\054 session state machine and command\057feedback watchdogs over I6\054 I7 and I8\056 Owner\072 Krrish\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 276.4 cm
+Q
+q
+1 0 0 1 49.2 251.4 cm
+q
+BT
+1 0 0 1 0 15.5 Tm
+12.5 TL
+/F2 9.5 Tf
+0 0 0 rg
+(T10\056) Tj
+/F1 9.5 Tf
+( Test C4 Motion safety and C5 Robot interface timing with a loopback prototype\054 reporting p50\054 p95\054 p99 and worst\055case latency under load \050PR02\051\056 Owner\072) Tj
+T*
+(Joshua\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 248.4 cm
+Q
+q
+1 0 0 1 49.2 223.4 cm
+q
+BT
+1 0 0 1 0 15.5 Tm
+12.5 TL
+/F2 9.5 Tf
+0 0 0 rg
+(T11\056) Tj
+/F1 9.5 Tf
+( Validate C4 Motion safety full\055path and stopping\055envelope behavior with swept\055volume simulation\054 braking tests and fault injection \050PR05\054 closes G3\051\056 Owner\072) Tj
+T*
+(Joshua\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 220.4 cm
+Q
+q
+1 0 0 1 49.2 207.9 cm
+q
+BT
+1 0 0 1 0 3 Tm
+12.5 TL
+/F2 9.5 Tf
+0 0 0 rg
+(T12\056) Tj
+/F1 9.5 Tf
+( Test a physical trial of at least 100 control steps through C4 Motion safety and C5 Robot interface on the lab arm \050AC\05502\0561 to AC\05502\0563\051\056 Owner\072 Krrish\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 204.9 cm
+Q
+q
+1 0 0 1 49.2 194.9 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(12 tasks\072 Joshua is primarily responsible for 6 and Krrish for 6\056 Ownership follows the D0\057D2 component split \050Joshua\072 C1\054 C4\073 Krrish\072 C2\054 C3\054 C5\051\056) Tj
+T*
+ET
+Q
+Q
+Q
+
+endstream
+endobj
+6 0 obj
+<<
+/F1 7 0 R
+/F2 8 0 R
+/F3 9 0 R
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0.0 0.0 841.889764 595.275591 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/CropBox [ 0.0 0.0 841.889764 595.275591 ]
+/TrimBox [ 0.0 0.0 841.889764 595.275591 ]
+/BleedBox [ 0.0 0.0 841.889764 595.275591 ]
+/ArtBox [ 0.0 0.0 841.889764 595.275591 ]
+/Parent 2 0 R
+>>
+endobj
+11 0 obj
+<<
+/Length 12157
+>>
+stream
+q
+0.97267253 0.0 0.0 0.97267253 35.7665586 0.0 cm
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+BT
+/F1 8 Tf
+9.6 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 43.2 28.8 Tm
+(World Action Models for Cross Embodiment Robot Control \174 Assignment 8 \174 Joshua Jerin and Krrish Thakku Suresh) Tj
+T*
+ET
+BT
+1 0 0 1 723.448 28.8 Tm
+(Page 2) Tj
+T*
+ET
+Q
+q
+1 0 0 1 49.2 547.4 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 15 Tf
+19 TL
+(2\056 Milestones List \050Assignment \0436\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 516.4 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 15.5 Tm
+/F1 9.5 Tf
+12.5 TL
+-0.053478 Tw
+(Course deliverables carry their submission dates\056 Internal milestones take their date from Table 1\073 major ones include a 3\055day protected block\056 Internal milestones fall) Tj
+T*
+0 Tw
+(every one to three weeks of working time through the implementation semester\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 25.2 168.4 cm
+q
+0.901961 0.901961 0.901961 rg
+n
+0 348 741.6 -16 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 4 335 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(ID) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 335 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Milestone) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 158.8 335 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(What it demonstrates) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 389.2 335 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Date) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 335 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(How verified) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 626.8 335 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Verified by) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 698.8 335 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Status) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 319 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 309 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(D0 High\055Level System Design) Tj
+T*
+(\050major\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 158.8 309 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Block diagram\054 component responsibilities\054 interface table and) Tj
+T*
+(data flow for C1\226C5 and I1\226I10\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 389.2 319 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Oct 2\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 319 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Graded submission and advisor review) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 626.8 319 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Huu Tri Nguyen) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 698.8 319 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Complete) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 293 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 293 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(D1 Detailed Design \050major\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 158.8 273 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(Experiment registry data model\054 check\137command and) Tj
+T*
+(authorize\137trial algorithms\054 API contract\054 build\055versus\055reuse) Tj
+T*
+(and technology choices\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 389.2 293 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Oct 8\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 293 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Graded submission) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 626.8 293 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Huu Tri Nguyen) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 698.8 293 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Complete) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 257 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M3) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 247 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(D2 Detailed Design and peer) Tj
+T*
+(review \050major\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 158.8 247 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(C1\054 C3 and C5 finished\073 edge cases EC01\226EC20\073) Tj
+T*
+(requirements traceability\073 review actions PR01\226PR06\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 389.2 257 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Oct 14\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 257 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Graded submission) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 626.8 257 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Huu Tri Nguyen) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 698.8 257 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Complete) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 231 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M4) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 221 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Assignment 8 plan \050Assignments) Tj
+T*
+(\0435 and \0436\051 \050major\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 158.8 221 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Task list\054 milestones\054 timeline\054 effort matrix\054 WBS and risk) Tj
+T*
+(register\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 389.2 231 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Oct 28\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 221 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Graded submission\073 Tasklist\056md in repository) Tj
+T*
+(root) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 626.8 231 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Huu Tri Nguyen) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 698.8 231 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Planned) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 205 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M5) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 205 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Model\054 robot and driver approved) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 158.8 195 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Gap G1 closed\072 chosen model\054 arm\054 joint count n\054 driver and) Tj
+T*
+(adapter recorded\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 389.2 205 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Nov 10\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 195 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Written advisor approval committed to the) Tj
+T*
+(repository) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 626.8 205 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Huu Tri Nguyen) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 698.8 205 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Planned) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 179 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M6) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 169 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Validated demonstration dataset) Tj
+T*
+(ready) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 158.8 169 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(At least 50 demonstrations pass validate\137setup with privacy) Tj
+T*
+(review recorded \050AC\05501\0561\054 AC\05501\0564\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 389.2 179 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Nov 27\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 159 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(C1 manifest shows ready status\073 mixed) Tj
+T*
+(valid\057invalid dataset test refuses with every) Tj
+T*
+(error listed) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 626.8 179 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Team) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 698.8 179 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Planned) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 143 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M7) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 143 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(First registered checkpoint) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 158.8 133 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(C2 produces a checkpoint linked to its datasets\054 robot) Tj
+T*
+(description\054 settings and clean code version \050NF01\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 389.2 143 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Dec 4\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 133 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(register\137checkpoint returns status complete\073) Tj
+T*
+(registry rows and weights hash checked) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 626.8 143 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Team) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 698.8 143 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Planned) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 117 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M8) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 117 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Timing margins measured) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 158.8 107 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(20 ms heartbeat and 50 ms command lifetime hold under) Tj
+T*
+(CPU\057GPU and logging load \050PR02\054 NF03\054 NF04\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 389.2 117 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Jan 25\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 107 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Latency report with p50\057p95\057p99\057worst case) Tj
+T*
+(committed to Planning) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 626.8 117 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Team) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 698.8 117 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Planned) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 91 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M9) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 81 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Complete evaluation report) Tj
+T*
+(\050major\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 158.8 81 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(50\055episode candidate and matched baseline runs with) Tj
+T*
+(exposure labels \050US\05502\054 AC\05501\0561\22601\0563\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 389.2 91 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Jan 21\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 81 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(C4 recount of Episode rows matches the) Tj
+T*
+(hashed I5 report) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 626.8 91 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Team) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 698.8 91 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Planned) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 65 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M10) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 65 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Hardware authorization \050major\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 158.8 55 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(G3 closed and authorize\137trial allows a session with approved) Tj
+T*
+(limits and a tested E\055stop \050NF11\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 389.2 65 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Feb 7\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 45 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(Recorded swept\055path\054 braking and) Tj
+T*
+(fault\055injection evidence\073 authorize\137trial) Tj
+T*
+(returns allowed) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 626.8 65 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Huu Tri Nguyen) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 698.8 65 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Planned) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 29 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M11) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 19 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(100\055step physical trial logged) Tj
+T*
+(\050major\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 158.8 19 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Every commanded position in bounds and speed at or under) Tj
+T*
+(0\05625 m\057s for 100\053 steps \050AC\05502\0561\22602\0563\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 389.2 29 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Feb 16\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 19 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Complete ControlStep log and event record) Tj
+T*
+(reviewed) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 626.8 29 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Huu Tri Nguyen) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 698.8 29 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Planned) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M12) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Week 14 report \050major\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 158.8 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Progress against this plan\054 reproducing these tables\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 389.2 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Apr 16\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Graded submission) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 626.8 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Huu Tri Nguyen) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 698.8 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Planned) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.6 0.6 0.6 RG
+0.4 w
+n
+0 348 m
+741.6 348 l
+S
+n
+0 0 m
+741.6 0 l
+S
+n
+0 0 m
+0 348 l
+S
+n
+741.6 0 m
+741.6 348 l
+S
+n
+0 332 m
+741.6 332 l
+S
+n
+0 306 m
+741.6 306 l
+S
+n
+0 270 m
+741.6 270 l
+S
+n
+0 244 m
+741.6 244 l
+S
+n
+0 218 m
+741.6 218 l
+S
+n
+0 192 m
+741.6 192 l
+S
+n
+0 156 m
+741.6 156 l
+S
+n
+0 130 m
+741.6 130 l
+S
+n
+0 104 m
+741.6 104 l
+S
+n
+0 78 m
+741.6 78 l
+S
+n
+0 42 m
+741.6 42 l
+S
+n
+0 16 m
+741.6 16 l
+S
+n
+28.8 0 m
+28.8 348 l
+S
+n
+154.8 0 m
+154.8 348 l
+S
+n
+385.2 0 m
+385.2 348 l
+S
+n
+453.6 0 m
+453.6 348 l
+S
+n
+622.8 0 m
+622.8 348 l
+S
+n
+694.8 0 m
+694.8 348 l
+S
+Q
+Q
+Q
+Q
+
+endstream
+endobj
+12 0 obj
+<<
+/Contents 13 0 R
+/MediaBox [ 0.0 0.0 841.889764 595.275591 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/CropBox [ 0.0 0.0 841.889764 595.275591 ]
+/TrimBox [ 0.0 0.0 841.889764 595.275591 ]
+/BleedBox [ 0.0 0.0 841.889764 595.275591 ]
+/ArtBox [ 0.0 0.0 841.889764 595.275591 ]
+/Parent 2 0 R
+>>
+endobj
+13 0 obj
+<<
+/Length 15562
+>>
+stream
+q
+0.97267253 0.0 0.0 0.97267253 35.7665586 0.0 cm
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+BT
+/F1 8 Tf
+9.6 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 43.2 28.8 Tm
+(World Action Models for Cross Embodiment Robot Control \174 Assignment 8 \174 Joshua Jerin and Krrish Thakku Suresh) Tj
+T*
+ET
+BT
+1 0 0 1 723.448 28.8 Tm
+(Page 3) Tj
+T*
+ET
+Q
+q
+1 0 0 1 49.2 547.4 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 15 Tf
+19 TL
+(3\056 Table 1\072 Timeline \050Assignment \0436\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 491.4 cm
+q
+BT
+1 0 0 1 0 40.5 Tm
+12.5 TL
+/F1 9.5 Tf
+0 0 0 rg
+(Durations come from each member\047s PERT estimate \050O \053 4M \053 P\051 \057 6 at 6 hours per week each\054 plus a 15\045 buffer per task shown in its own column\056 Each major) Tj
+T*
+(milestone has a 3\055day protected block before it\056 Each member works on one primary task at a time\056 Blocked dates removed from the schedule\072 Fall final exam week) Tj
+T*
+-0.066629 Tw
+(\050Dec 6\054 2026 to Dec 12\054 2026\051\073 Winter break \050Dec 13\054 2026 to Jan 10\054 2027\051\073 Spring break \050Mar 15\054 2027 to Mar 21\054 2027\051\056 ) Tj
+/F2 9.5 Tf
+(Critical path\072) Tj
+/F1 9.5 Tf
+( T1 \055\076 T2 \055\076 T3 \055\076 T7 \055\076 T11) Tj
+T*
+0 Tw
+(\055\076 T10 \055\076 T8 \055\076 T12\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 61.2 63.4 cm
+q
+0.901961 0.901961 0.901961 rg
+n
+0 428 669.6 -26 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 4 415 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(ID) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 415 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Statement) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 415 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Owner) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 415 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Start) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 415 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Completion) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 405 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F2 8 Tf
+10 TL
+(Work) Tj
+T*
+(days) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 405 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F2 8 Tf
+10 TL
+(Buffer) Tj
+T*
+(days) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 415 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Depends on) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 415 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Critical) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 405 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F2 8 Tf
+10 TL
+(High\055impact) Tj
+T*
+(risk) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 389 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 369 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(Research and select the pretrained model\054 robot arm\054 driver and) Tj
+T*
+(action adapter for C2 Model and C5 Robot interface\054 and confirm) Tj
+T*
+(them with the advisor \050closes gap G1\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 389 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Krrish) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 389 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Nov 2\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 389 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Nov 10\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 389 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(7) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 389 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 389 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(None) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 389 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Yes) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 389 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(R1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 353 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 333 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(Develop C1 Experiment setup validation \050validate\137setup over I1\051) Tj
+T*
+(and the privacy\137review gate\054 including the camera\055data retention) Tj
+T*
+(checklist \050PR04\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 353 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Joshua) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 353 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Nov 11\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 353 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Nov 16\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 353 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(5) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 353 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 353 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 353 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Yes) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 353 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 317 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T3) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 297 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(Obtain at least 50 demonstrations on the selected arm and register) Tj
+T*
+(them through the C1 Experiment setup dataset manifest) Tj
+T*
+(\050commit\137dataset\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 317 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Joshua) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 317 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Nov 17\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 317 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Nov 27\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 317 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(9) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 317 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 317 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 317 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Yes) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 317 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(R7) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 281 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T4) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 261 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(Develop the C2 Model adaptation job \050start\137adaptation over I2\054) Tj
+T*
+(train\137job\054 register\137checkpoint\051 and produce the first registered) Tj
+T*
+(checkpoint\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 281 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Krrish) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 281 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Nov 29\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 281 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Dec 4\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 281 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(5) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 281 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 281 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T1\054 T3\054 T9) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 271 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(No \0507 d) Tj
+T*
+(slack\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 281 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(R2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 245 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T5) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 235 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Develop C3 Simulation and evaluation in MuJoCo\072 validate\137robot) Tj
+T*
+(and evaluate over I3 with the frozen evaluation specification\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 245 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Krrish) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 245 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Nov 11\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 245 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Nov 19\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 245 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(7) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 245 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 245 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 235 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(No \0507 d) Tj
+T*
+(slack\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 245 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 219 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T6) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 199 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(Validate the adapted checkpoint in C3 Simulation and evaluation) Tj
+T*
+(against a matched single\055embodiment baseline and publish the I5) Tj
+T*
+(report with exposure labels \050PR03\054 PR06\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 219 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Krrish) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 219 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Dec 5\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 219 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Jan 18\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 219 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(7) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 219 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 219 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T4\054 T5) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 209 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(No \0507 d) Tj
+T*
+(slack\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 219 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 183 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T7) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 173 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Develop C4 Motion safety check\137command and the bounded log) Tj
+T*
+(writer over I4 and I7\054 with Hypothesis property tests\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 183 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Joshua) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 183 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Nov 28\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 183 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Dec 4\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 183 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(6) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 183 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 183 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T1\054 T3) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 183 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Yes) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 183 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 157 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T8) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 137 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(Develop the C4 Motion safety authorize\137trial gate\054 stop\137trial and) Tj
+T*
+(the I9 command\055line tool\054 with the append\055only event record) Tj
+T*
+(\050PR01\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 157 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Joshua) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 157 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Jan 26\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 157 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Feb 4\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 157 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(8) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 157 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 157 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T6\054 T7\054 T10) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 157 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Yes) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 157 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 121 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T9) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 111 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Develop the C5 Robot interface adapter\054 session state machine) Tj
+T*
+(and command\057feedback watchdogs over I6\054 I7 and I8\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 121 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Krrish) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 121 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Nov 20\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 121 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Nov 28\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 121 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(7) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 121 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 121 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T1\054 T5) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 111 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(No \0507 d) Tj
+T*
+(slack\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 121 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 95 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T10) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 75 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(Test C4 Motion safety and C5 Robot interface timing with a) Tj
+T*
+(loopback prototype\054 reporting p50\054 p95\054 p99 and worst\055case) Tj
+T*
+(latency under load \050PR02\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 95 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Joshua) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 95 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Jan 17\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 95 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Jan 25\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 95 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(7) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 95 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 95 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T7\054 T9\054 T11) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 95 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Yes) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 95 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(R2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 59 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T11) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 39 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(Validate C4 Motion safety full\055path and stopping\055envelope) Tj
+T*
+(behavior with swept\055volume simulation\054 braking tests and fault) Tj
+T*
+(injection \050PR05\054 closes G3\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 59 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Joshua) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 59 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Dec 5\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 59 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Jan 16\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 59 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(6) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 59 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 59 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T5\054 T7) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 59 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Yes) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 59 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 23 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T12) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(Test a physical trial of at least 100 control steps through C4 Motion) Tj
+T*
+(safety and C5 Robot interface on the lab arm \050AC\05502\0561 to) Tj
+T*
+(AC\05502\0563\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 23 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Krrish) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 23 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Feb 5\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 23 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Feb 13\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 23 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(7) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 23 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 23 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T8\054 T10\054 T11) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 23 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Yes) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 23 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(R7) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.6 0.6 0.6 RG
+0.4 w
+n
+0 428 m
+669.6 428 l
+S
+n
+0 0 m
+0 428 l
+S
+n
+669.6 0 m
+669.6 428 l
+S
+n
+0 0 m
+669.6 0 l
+S
+n
+0 402 m
+669.6 402 l
+S
+n
+0 366 m
+669.6 366 l
+S
+n
+0 330 m
+669.6 330 l
+S
+n
+0 294 m
+669.6 294 l
+S
+n
+0 258 m
+669.6 258 l
+S
+n
+0 232 m
+669.6 232 l
+S
+n
+0 196 m
+669.6 196 l
+S
+n
+0 170 m
+669.6 170 l
+S
+n
+0 134 m
+669.6 134 l
+S
+n
+0 108 m
+669.6 108 l
+S
+n
+0 72 m
+669.6 72 l
+S
+n
+0 36 m
+669.6 36 l
+S
+n
+28.8 0 m
+28.8 428 l
+S
+n
+273.6 0 m
+273.6 428 l
+S
+n
+313.2 0 m
+313.2 428 l
+S
+n
+370.8 0 m
+370.8 428 l
+S
+n
+428.4 0 m
+428.4 428 l
+S
+n
+464.4 0 m
+464.4 428 l
+S
+n
+504 0 m
+504 428 l
+S
+n
+558 0 m
+558 428 l
+S
+n
+612 0 m
+612 428 l
+S
+Q
+Q
+Q
+Q
+
+endstream
+endobj
+14 0 obj
+<<
+/Contents 15 0 R
+/MediaBox [ 0.0 0.0 841.889764 595.275591 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/CropBox [ 0.0 0.0 841.889764 595.275591 ]
+/TrimBox [ 0.0 0.0 841.889764 595.275591 ]
+/BleedBox [ 0.0 0.0 841.889764 595.275591 ]
+/ArtBox [ 0.0 0.0 841.889764 595.275591 ]
+/Parent 2 0 R
+>>
+endobj
+15 0 obj
+<<
+/Length 10037
+>>
+stream
+q
+0.97267253 0.0 0.0 0.97267253 35.7665586 0.0 cm
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+BT
+/F1 8 Tf
+9.6 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 43.2 28.8 Tm
+(World Action Models for Cross Embodiment Robot Control \174 Assignment 8 \174 Joshua Jerin and Krrish Thakku Suresh) Tj
+T*
+ET
+BT
+1 0 0 1 723.448 28.8 Tm
+(Page 4) Tj
+T*
+ET
+Q
+q
+1 0 0 1 61.2 392.4 cm
+q
+0.901961 0.901961 0.901961 rg
+n
+0 174 669.6 -26 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 4 161 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(ID) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 161 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Statement) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 161 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Owner) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 161 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Start) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 161 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Completion) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 151 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F2 8 Tf
+10 TL
+(Work) Tj
+T*
+(days) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 151 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F2 8 Tf
+10 TL
+(Buffer) Tj
+T*
+(days) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 161 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Depends on) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 161 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Critical) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 151 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F2 8 Tf
+10 TL
+(High\055impact) Tj
+T*
+(risk) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 135 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M5) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 135 cm
+q
+BT
+1 0 0 1 0 2 Tm
+10 TL
+/F2 8 Tf
+0 0 0 rg
+(Milestone\072) Tj
+/F1 8 Tf
+( Model\054 robot and driver approved) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 135 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 135 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 135 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Nov 10\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 135 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 135 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 135 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 135 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 135 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 119 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M6) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 119 cm
+q
+BT
+1 0 0 1 0 2 Tm
+10 TL
+/F2 8 Tf
+0 0 0 rg
+(Milestone\072) Tj
+/F1 8 Tf
+( Validated demonstration dataset ready) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 119 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 119 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 119 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Nov 27\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 119 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 119 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 119 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T2\054 T3) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 119 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 119 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 103 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M7) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 103 cm
+q
+BT
+1 0 0 1 0 2 Tm
+10 TL
+/F2 8 Tf
+0 0 0 rg
+(Milestone\072) Tj
+/F1 8 Tf
+( First registered checkpoint) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 103 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 103 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 103 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Dec 4\054 2026) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 103 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 103 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 103 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T4) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 103 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 103 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 87 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M8) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 87 cm
+q
+BT
+1 0 0 1 0 2 Tm
+10 TL
+/F2 8 Tf
+0 0 0 rg
+(Milestone\072) Tj
+/F1 8 Tf
+( Timing margins measured) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 87 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 87 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 87 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Jan 25\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 87 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 87 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 87 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T10) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 87 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 87 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 71 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M9) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 61 cm
+q
+BT
+1 0 0 1 0 12 Tm
+10 TL
+/F2 8 Tf
+0 0 0 rg
+(Milestone\072) Tj
+/F1 8 Tf
+( Complete evaluation report \050after 3\055day protected) Tj
+T*
+(block\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 71 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 71 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 71 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Jan 21\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 71 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 71 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(3) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 71 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T6) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 71 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 71 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 45 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M10) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 45 cm
+q
+BT
+1 0 0 1 0 2 Tm
+10 TL
+/F2 8 Tf
+0 0 0 rg
+(Milestone\072) Tj
+/F1 8 Tf
+( Hardware authorization \050after 3\055day protected block\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 45 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 45 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 45 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Feb 7\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 45 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 45 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(3) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 45 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T8\054 T11) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 45 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 45 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 29 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M11) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 19 cm
+q
+BT
+1 0 0 1 0 12 Tm
+10 TL
+/F2 8 Tf
+0 0 0 rg
+(Milestone\072) Tj
+/F1 8 Tf
+( 100\055step physical trial logged \050after 3\055day protected) Tj
+T*
+(block\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 29 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 29 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 29 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Feb 16\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 29 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 29 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(3) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 29 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T12) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 29 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Yes) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 29 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M12) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 3 cm
+q
+BT
+1 0 0 1 0 2 Tm
+10 TL
+/F2 8 Tf
+0 0 0 rg
+(Milestone\072) Tj
+/F1 8 Tf
+( Week 14 report \050course deliverable\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 277.6 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 317.2 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 374.8 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Apr 16\054 2027) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 432.4 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 468.4 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 508 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(M11) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 562 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 616 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(\226) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.6 0.6 0.6 RG
+0.4 w
+n
+0 174 m
+669.6 174 l
+S
+n
+0 148 m
+0 174 l
+S
+n
+0 0 m
+0 148 l
+S
+n
+669.6 148 m
+669.6 174 l
+S
+n
+669.6 0 m
+669.6 148 l
+S
+n
+0 0 m
+669.6 0 l
+S
+n
+0 148 m
+669.6 148 l
+S
+n
+28.8 148 m
+28.8 174 l
+S
+n
+273.6 148 m
+273.6 174 l
+S
+n
+313.2 148 m
+313.2 174 l
+S
+n
+370.8 148 m
+370.8 174 l
+S
+n
+428.4 148 m
+428.4 174 l
+S
+n
+464.4 148 m
+464.4 174 l
+S
+n
+504 148 m
+504 174 l
+S
+n
+558 148 m
+558 174 l
+S
+n
+612 148 m
+612 174 l
+S
+n
+0 132 m
+669.6 132 l
+S
+n
+0 116 m
+669.6 116 l
+S
+n
+0 100 m
+669.6 100 l
+S
+n
+0 84 m
+669.6 84 l
+S
+n
+0 58 m
+669.6 58 l
+S
+n
+0 42 m
+669.6 42 l
+S
+n
+0 16 m
+669.6 16 l
+S
+n
+28.8 0 m
+28.8 148 l
+S
+n
+273.6 0 m
+273.6 148 l
+S
+n
+313.2 0 m
+313.2 148 l
+S
+n
+370.8 0 m
+370.8 148 l
+S
+n
+428.4 0 m
+428.4 148 l
+S
+n
+464.4 0 m
+464.4 148 l
+S
+n
+504 0 m
+504 148 l
+S
+n
+558 0 m
+558 148 l
+S
+n
+612 0 m
+612 148 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 49.2 386.4 cm
+Q
+q
+1 0 0 1 49.2 361.4 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 15.5 Tm
+/F1 9.5 Tf
+12.5 TL
+(Planned completion of all tasks is Feb 13\054 2027\056 The time between then and the Week 14 report is unscheduled slack that absorbs schedule risks\054 in particular R1 \050a) Tj
+T*
+(model decision slipping to early December\051 and R7 \050delayed lab\054 arm or GPU access\051\056) Tj
+T*
+ET
+Q
+Q
+Q
+
+endstream
+endobj
+16 0 obj
+<<
+/Contents 17 0 R
+/MediaBox [ 0.0 0.0 841.889764 595.275591 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/CropBox [ 0.0 0.0 841.889764 595.275591 ]
+/TrimBox [ 0.0 0.0 841.889764 595.275591 ]
+/BleedBox [ 0.0 0.0 841.889764 595.275591 ]
+/ArtBox [ 0.0 0.0 841.889764 595.275591 ]
+/Parent 2 0 R
+>>
+endobj
+17 0 obj
+<<
+/Length 6613
+>>
+stream
+q
+0.97267253 0.0 0.0 0.97267253 35.7665586 0.0 cm
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+BT
+/F1 8 Tf
+9.6 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 43.2 28.8 Tm
+(World Action Models for Cross Embodiment Robot Control \174 Assignment 8 \174 Joshua Jerin and Krrish Thakku Suresh) Tj
+T*
+ET
+BT
+1 0 0 1 723.448 28.8 Tm
+(Page 5) Tj
+T*
+ET
+Q
+q
+1 0 0 1 49.2 552.4 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 11 Tf
+14 TL
+(Figure 1\056 Gantt view of Table 1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 528.4 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Gray bar\072 task\056 Black bar\072 critical\055path task\056 Light gray\072 task buffer\056 Outlined white box\072 protected block\056 Diamond\072 milestone\056 Dashed vertical line\072 blocked dates removed from the calendar \050fall) Tj
+T*
+(exam week running into winter break\051\056 The horizontal scale is working calendar days\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 524.4 cm
+Q
+q
+1 0 0 1 49.2 194.4 cm
+q
+1 0 0 1 0 0 cm
+0 0 0 RG
+1 w
+0 J
+0 j
+[ ] 0 d
+0 0 0 rg
+BT
+/F3 10 Tf
+12 TL
+ET
+BT
+/F3 10 Tf
+12 TL
+ET
+q
+1 0 0 1 0 0 cm
+q
+0.6 0.6 0.6 RG
+0.4 w
+0 J
+0 j
+[ ] 0 d
+n
+165.6 0 m
+165.6 315 l
+S
+Q
+q
+BT
+/F1 7 Tf
+8.4 TL
+ET
+BT
+/F1 7 Tf
+8.4 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 167.6 306 Tm
+(Nov 2026) Tj
+T*
+ET
+Q
+q
+0.6 0.6 0.6 RG
+0.4 w
+0 J
+0 j
+[ ] 0 d
+n
+380.1205 0 m
+380.1205 315 l
+S
+Q
+q
+BT
+/F1 7 Tf
+8.4 TL
+ET
+BT
+/F1 7 Tf
+8.4 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 382.1205 306 Tm
+(Dec 2026) Tj
+T*
+ET
+Q
+q
+0.6 0.6 0.6 RG
+0.4 w
+0 J
+0 j
+[ ] 0 d
+n
+417.1068 0 m
+417.1068 315 l
+S
+Q
+q
+BT
+/F1 7 Tf
+8.4 TL
+ET
+BT
+/F1 7 Tf
+8.4 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 419.1068 306 Tm
+(Jan 2027) Tj
+T*
+ET
+Q
+q
+0 0 0 RG
+1.2 w
+0 J
+0 j
+[ 2 2 ] 0 d
+n
+417.1068 0 m
+417.1068 300 l
+S
+Q
+q
+0.6 0.6 0.6 RG
+0.4 w
+0 J
+0 j
+[ ] 0 d
+n
+572.4493 0 m
+572.4493 315 l
+S
+Q
+q
+BT
+/F1 7 Tf
+8.4 TL
+ET
+BT
+/F1 7 Tf
+8.4 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 574.4493 306 Tm
+(Feb 2027) Tj
+T*
+ET
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 289 Tm
+(T1  Krrish) Tj
+T*
+ET
+Q
+q
+0 0 0 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+165.6 287 51.78082 10 re
+f*
+Q
+q
+0.85098 0.85098 0.85098 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+217.3808 287 14.79452 10 re
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 274 Tm
+(T2  Joshua) Tj
+T*
+ET
+Q
+q
+0 0 0 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+232.1753 272 36.9863 10 re
+f*
+Q
+q
+0.85098 0.85098 0.85098 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+269.1616 272 7.39726 10 re
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 259 Tm
+(T5  Krrish) Tj
+T*
+ET
+Q
+q
+0.54902 0.54902 0.54902 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+232.1753 257 51.78082 10 re
+f*
+Q
+q
+0.85098 0.85098 0.85098 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+283.9562 257 14.79452 10 re
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 244 Tm
+(T3  Joshua) Tj
+T*
+ET
+Q
+q
+0 0 0 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+276.5589 242 66.57534 10 re
+f*
+Q
+q
+0.85098 0.85098 0.85098 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+343.1342 242 14.79452 10 re
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 229 Tm
+(T9  Krrish) Tj
+T*
+ET
+Q
+q
+0.54902 0.54902 0.54902 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+298.7507 227 51.78082 10 re
+f*
+Q
+q
+0.85098 0.85098 0.85098 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+350.5315 227 14.79452 10 re
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 214 Tm
+(T7  Joshua) Tj
+T*
+ET
+Q
+q
+0 0 0 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+357.9288 212 44.38356 10 re
+f*
+Q
+q
+0.85098 0.85098 0.85098 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+402.3123 212 7.39726 10 re
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 199 Tm
+(T4  Krrish) Tj
+T*
+ET
+Q
+q
+0.54902 0.54902 0.54902 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+365.326 197 36.9863 10 re
+f*
+Q
+q
+0.85098 0.85098 0.85098 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+402.3123 197 7.39726 10 re
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 184 Tm
+(T6  Krrish) Tj
+T*
+ET
+Q
+q
+0.54902 0.54902 0.54902 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+409.7096 182 51.78082 10 re
+f*
+Q
+q
+0.85098 0.85098 0.85098 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+461.4904 182 14.79452 10 re
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 169 Tm
+(T11  Joshua) Tj
+T*
+ET
+Q
+q
+0 0 0 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+409.7096 167 44.38356 10 re
+f*
+Q
+q
+0.85098 0.85098 0.85098 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+454.0932 167 7.39726 10 re
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 154 Tm
+(T10  Joshua) Tj
+T*
+ET
+Q
+q
+0 0 0 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+461.4904 152 51.78082 10 re
+f*
+Q
+q
+0.85098 0.85098 0.85098 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+513.2712 152 14.79452 10 re
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 139 Tm
+(T8  Joshua) Tj
+T*
+ET
+Q
+q
+0 0 0 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+528.0658 137 59.17808 10 re
+f*
+Q
+q
+0.85098 0.85098 0.85098 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+587.2438 137 14.79452 10 re
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 124 Tm
+(T12  Krrish) Tj
+T*
+ET
+Q
+q
+0 0 0 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+602.0384 122 51.78082 10 re
+f*
+Q
+q
+0.85098 0.85098 0.85098 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+653.8192 122 14.79452 10 re
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 109 Tm
+(M5  Model\054 robot and driver approved) Tj
+T*
+ET
+Q
+q
+0 0 0 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+232.1753 117 m
+237.1753 112 l
+232.1753 107 l
+227.1753 112 l
+h
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 94 Tm
+(M6  Validated demonstration dataset ready) Tj
+T*
+ET
+Q
+q
+0 0 0 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+357.9288 102 m
+362.9288 97 l
+357.9288 92 l
+352.9288 97 l
+h
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 79 Tm
+(M7  First registered checkpoint) Tj
+T*
+ET
+Q
+q
+0 0 0 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+409.7096 87 m
+414.7096 82 l
+409.7096 77 l
+404.7096 82 l
+h
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 64 Tm
+(M9  Complete evaluation report) Tj
+T*
+ET
+Q
+q
+1 1 1 rg
+0 0 0 RG
+0.6 w
+0 J
+0 j
+[ ] 0 d
+n
+476.2849 62 22.19178 10 re
+B*
+Q
+q
+0 0 0 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+498.4767 72 m
+503.4767 67 l
+498.4767 62 l
+493.4767 67 l
+h
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 49 Tm
+(M8  Timing margins measured) Tj
+T*
+ET
+Q
+q
+0 0 0 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+528.0658 57 m
+533.0658 52 l
+528.0658 47 l
+523.0658 52 l
+h
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 34 Tm
+(M10  Hardware authorization) Tj
+T*
+ET
+Q
+q
+1 1 1 rg
+0 0 0 RG
+0.6 w
+0 J
+0 j
+[ ] 0 d
+n
+602.0384 32 22.19178 10 re
+B*
+Q
+q
+0 0 0 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+624.2301 42 m
+629.2301 37 l
+624.2301 32 l
+619.2301 37 l
+h
+f*
+Q
+q
+BT
+/F1 7.5 Tf
+9 TL
+ET
+BT
+/F1 7.5 Tf
+9 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 0 19 Tm
+(M11  100\055step physical trial logged) Tj
+T*
+ET
+Q
+q
+1 1 1 rg
+0 0 0 RG
+0.6 w
+0 J
+0 j
+[ ] 0 d
+n
+668.6137 17 22.19178 10 re
+B*
+Q
+q
+0 0 0 rg
+1 w
+0 J
+0 j
+[ ] 0 d
+n
+690.8055 27 m
+695.8055 22 l
+690.8055 17 l
+685.8055 22 l
+h
+f*
+Q
+Q
+Q
+Q
+Q
+
+endstream
+endobj
+18 0 obj
+<<
+/Contents 19 0 R
+/MediaBox [ 0.0 0.0 841.889764 595.275591 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/CropBox [ 0.0 0.0 841.889764 595.275591 ]
+/TrimBox [ 0.0 0.0 841.889764 595.275591 ]
+/BleedBox [ 0.0 0.0 841.889764 595.275591 ]
+/ArtBox [ 0.0 0.0 841.889764 595.275591 ]
+/Parent 2 0 R
+>>
+endobj
+19 0 obj
+<<
+/Length 10616
+>>
+stream
+q
+0.97267253 0.0 0.0 0.97267253 35.7665586 0.0 cm
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+BT
+/F1 8 Tf
+9.6 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 43.2 28.8 Tm
+(World Action Models for Cross Embodiment Robot Control \174 Assignment 8 \174 Joshua Jerin and Krrish Thakku Suresh) Tj
+T*
+ET
+BT
+1 0 0 1 723.448 28.8 Tm
+(Page 6) Tj
+T*
+ET
+Q
+q
+1 0 0 1 49.2 547.4 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 15 Tf
+19 TL
+(4\056 Table 2\072 Effort Matrix \050Assignment \0436\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 516.4 cm
+q
+BT
+1 0 0 1 0 15.5 Tm
+12.5 TL
+/F1 9.5 Tf
+0 0 0 rg
+(Hours are each member\222s PERT expected value for their share of the task\056 ) Tj
+/F2 9.5 Tf
+(\050P\051) Tj
+/F1 9.5 Tf
+( marks the one member of primary responsibility\054 who carries the largest share on) Tj
+T*
+(every task\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 43.2 166.4 cm
+q
+0.901961 0.901961 0.901961 rg
+n
+0 350 705.6 -26 re
+f*
+0.901961 0.901961 0.901961 rg
+n
+0 16 705.6 -16 re
+f*
+0.901961 0.901961 0.901961 rg
+n
+0 32 705.6 -16 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 4 337 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(ID) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 337 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Task) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 337 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Joshua Jerin \050h\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 551.2 327 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F2 8 Tf
+10 TL
+(Krrish Thakku Suresh) Tj
+T*
+(\050h\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 644.8 337 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Row total \050h\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 311 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 301 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Research and select the pretrained model\054 robot arm\054 driver and action adapter for C2 Model and C5 Robot interface\054) Tj
+T*
+(and confirm them with the advisor \050closes gap G1\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 311 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(5\0560) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 551.2 311 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(5\0562 \050P\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 644.8 311 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(10\0562) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 285 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 275 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Develop C1 Experiment setup validation \050validate\137setup over I1\051 and the privacy\137review gate\054 including the) Tj
+T*
+(camera\055data retention checklist \050PR04\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 285 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(4\0562 \050P\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 551.2 285 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(4\0560) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 644.8 285 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(8\0562) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 259 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T3) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 249 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Obtain at least 50 demonstrations on the selected arm and register them through the C1 Experiment setup dataset) Tj
+T*
+(manifest \050commit\137dataset\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 259 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(7\0560 \050P\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 551.2 259 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(3\0567) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 644.8 259 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(10\0567) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 233 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T4) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 223 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Develop the C2 Model adaptation job \050start\137adaptation over I2\054 train\137job\054 register\137checkpoint\051 and produce the first) Tj
+T*
+(registered checkpoint\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 233 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(3\0560) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 551.2 233 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(4\0562 \050P\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 644.8 233 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(7\0562) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 207 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T5) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 197 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Develop C3 Simulation and evaluation in MuJoCo\072 validate\137robot and evaluate over I3 with the frozen evaluation) Tj
+T*
+(specification\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 207 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(3\0565) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 551.2 207 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(5\0562 \050P\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 644.8 207 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(8\0567) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 181 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T6) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 171 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Validate the adapted checkpoint in C3 Simulation and evaluation against a matched single\055embodiment baseline and) Tj
+T*
+(publish the I5 report with exposure labels \050PR03\054 PR06\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 181 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(4\0568) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 551.2 181 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(6\0560 \050P\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 644.8 181 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(10\0568) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 155 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T7) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 155 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Develop C4 Motion safety check\137command and the bounded log writer over I4 and I7\054 with Hypothesis property tests\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 155 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(4\0568 \050P\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 551.2 155 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(2\0568) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 644.8 155 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(7\0567) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 139 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T8) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 129 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+-0.046 Tw
+(Develop the C4 Motion safety authorize\137trial gate\054 stop\137trial and the I9 command\055line tool\054 with the append\055only event) Tj
+T*
+0 Tw
+(record \050PR01\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 139 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(6\0562 \050P\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 551.2 139 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(4\0560) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 644.8 139 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(10\0562) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 113 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T9) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 113 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+-0.019 Tw
+(Develop the C5 Robot interface adapter\054 session state machine and command\057feedback watchdogs over I6\054 I7 and I8\056) Tj
+T*
+0 Tw
+ET
+Q
+Q
+q
+1 0 0 1 457.6 113 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(4\0560) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 551.2 113 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(6\0560 \050P\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 644.8 113 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(10\0560) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 97 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T10) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 87 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Test C4 Motion safety and C5 Robot interface timing with a loopback prototype\054 reporting p50\054 p95\054 p99 and) Tj
+T*
+(worst\055case latency under load \050PR02\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 97 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(6\0560 \050P\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 551.2 97 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(3\0560) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 644.8 97 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(9\0560) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 71 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T11) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 61 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Validate C4 Motion safety full\055path and stopping\055envelope behavior with swept\055volume simulation\054 braking tests and) Tj
+T*
+(fault injection \050PR05\054 closes G3\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 71 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(5\0560 \050P\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 551.2 71 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(3\0568) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 644.8 71 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(8\0568) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 45 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T12) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 32.8 35 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Test a physical trial of at least 100 control steps through C4 Motion safety and C5 Robot interface on the lab arm) Tj
+T*
+(\050AC\05502\0561 to AC\05502\0563\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 45 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(3\0560) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 551.2 45 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(6\0560 \050P\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 644.8 45 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(9\0560) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 29 cm
+Q
+q
+1 0 0 1 32.8 19 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Column total) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 19 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(56\0565) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 551.2 19 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(53\0568) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 644.8 19 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(110\0563) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 13 cm
+Q
+q
+1 0 0 1 32.8 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Share of team effort) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 457.6 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(51\045) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 551.2 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(49\045) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 644.8 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(100\045) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.6 0.6 0.6 RG
+0.4 w
+n
+0 350 m
+705.6 350 l
+S
+n
+0 0 m
+705.6 0 l
+S
+n
+0 0 m
+0 350 l
+S
+n
+705.6 0 m
+705.6 350 l
+S
+n
+0 324 m
+705.6 324 l
+S
+n
+0 298 m
+705.6 298 l
+S
+n
+0 272 m
+705.6 272 l
+S
+n
+0 246 m
+705.6 246 l
+S
+n
+0 220 m
+705.6 220 l
+S
+n
+0 194 m
+705.6 194 l
+S
+n
+0 168 m
+705.6 168 l
+S
+n
+0 152 m
+705.6 152 l
+S
+n
+0 126 m
+705.6 126 l
+S
+n
+0 110 m
+705.6 110 l
+S
+n
+0 84 m
+705.6 84 l
+S
+n
+0 58 m
+705.6 58 l
+S
+n
+0 32 m
+705.6 32 l
+S
+n
+0 16 m
+705.6 16 l
+S
+n
+28.8 0 m
+28.8 350 l
+S
+n
+453.6 0 m
+453.6 350 l
+S
+n
+547.2 0 m
+547.2 350 l
+S
+n
+640.8 0 m
+640.8 350 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 49.2 160.4 cm
+Q
+q
+1 0 0 1 49.2 135.4 cm
+q
+BT
+1 0 0 1 0 15.5 Tm
+-0.124722 Tw
+12.5 TL
+/F2 9.5 Tf
+0 0 0 rg
+(Balance\056) Tj
+/F1 9.5 Tf
+( The column totals differ by 2\0567 hours \0505\045 of the per\055member average\051\054 so no rebalancing is planned\056 If actual hours drift\054 risk R6 applies\072 when one member) Tj
+T*
+0 Tw
+(runs 30\045 over expected hours\054 the team pairs up on that member\222s current task\056 Weekly check\055ins \050R5\051 compare logged hours against this table\056) Tj
+T*
+ET
+Q
+Q
+Q
+
+endstream
+endobj
+20 0 obj
+<<
+/Contents 21 0 R
+/MediaBox [ 0.0 0.0 841.889764 595.275591 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/CropBox [ 0.0 0.0 841.889764 595.275591 ]
+/TrimBox [ 0.0 0.0 841.889764 595.275591 ]
+/BleedBox [ 0.0 0.0 841.889764 595.275591 ]
+/ArtBox [ 0.0 0.0 841.889764 595.275591 ]
+/Parent 2 0 R
+>>
+endobj
+21 0 obj
+<<
+/Length 7820
+>>
+stream
+q
+0.97267253 0.0 0.0 0.97267253 35.7665586 0.0 cm
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+BT
+/F1 8 Tf
+9.6 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 43.2 28.8 Tm
+(World Action Models for Cross Embodiment Robot Control \174 Assignment 8 \174 Joshua Jerin and Krrish Thakku Suresh) Tj
+T*
+ET
+BT
+1 0 0 1 723.448 28.8 Tm
+(Page 7) Tj
+T*
+ET
+Q
+q
+1 0 0 1 49.2 547.4 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 15 Tf
+19 TL
+(5\056 Work Breakdown Structure) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 43.2 217.4 cm
+q
+0.901961 0.901961 0.901961 rg
+n
+0 324 705.6 -16 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 4 311 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(WBS) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 311 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Phase \057 task) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 311 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Owner) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 295 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(0) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 295 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(World Action Models for Cross Embodiment Robot Control) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 305 cm
+Q
+q
+1 0 0 1 4 279 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 279 cm
+q
+BT
+1 0 0 1 0 2 Tm
+10 TL
+/F2 8 Tf
+0 0 0 rg
+(Selection and approval) Tj
+/F1 8 Tf
+( \050P1\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 289 cm
+Q
+q
+1 0 0 1 4 263 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(1\0561) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 253 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(T1\072 Research and select the pretrained model\054 robot arm\054 driver and action adapter for C2 Model and C5 Robot interface\054 and confirm them with the advisor \050closes gap) Tj
+T*
+(G1\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 263 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Krrish) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 237 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 237 cm
+q
+BT
+1 0 0 1 0 2 Tm
+10 TL
+/F2 8 Tf
+0 0 0 rg
+(Data and adaptation) Tj
+/F1 8 Tf
+( \050P2\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 247 cm
+Q
+q
+1 0 0 1 4 221 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(2\0561) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 221 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T2\072 Develop C1 Experiment setup validation \050validate\137setup over I1\051 and the privacy\137review gate\054 including the camera\055data retention checklist \050PR04\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 221 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Joshua) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 205 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(2\0562) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 205 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T3\072 Obtain at least 50 demonstrations on the selected arm and register them through the C1 Experiment setup dataset manifest \050commit\137dataset\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 205 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Joshua) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 189 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(2\0563) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 189 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T4\072 Develop the C2 Model adaptation job \050start\137adaptation over I2\054 train\137job\054 register\137checkpoint\051 and produce the first registered checkpoint\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 189 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Krrish) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 173 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(3) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 173 cm
+q
+BT
+1 0 0 1 0 2 Tm
+10 TL
+/F2 8 Tf
+0 0 0 rg
+(Simulation and evaluation) Tj
+/F1 8 Tf
+( \050P3\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 183 cm
+Q
+q
+1 0 0 1 4 157 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(3\0561) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 157 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T5\072 Develop C3 Simulation and evaluation in MuJoCo\072 validate\137robot and evaluate over I3 with the frozen evaluation specification\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 157 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Krrish) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 141 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(3\0562) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 131 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(T6\072 Validate the adapted checkpoint in C3 Simulation and evaluation against a matched single\055embodiment baseline and publish the I5 report with exposure labels) Tj
+T*
+(\050PR03\054 PR06\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 141 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Krrish) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 115 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(4) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 115 cm
+q
+BT
+1 0 0 1 0 2 Tm
+10 TL
+/F2 8 Tf
+0 0 0 rg
+(Safety and robot control) Tj
+/F1 8 Tf
+( \050P4\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 125 cm
+Q
+q
+1 0 0 1 4 99 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(4\0561) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 99 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T7\072 Develop C4 Motion safety check\137command and the bounded log writer over I4 and I7\054 with Hypothesis property tests\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 99 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Joshua) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 83 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(4\0562) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 83 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T8\072 Develop the C4 Motion safety authorize\137trial gate\054 stop\137trial and the I9 command\055line tool\054 with the append\055only event record \050PR01\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 83 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Joshua) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 67 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(4\0563) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 67 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T9\072 Develop the C5 Robot interface adapter\054 session state machine and command\057feedback watchdogs over I6\054 I7 and I8\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 67 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Krrish) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 51 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(4\0564) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 51 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T10\072 Test C4 Motion safety and C5 Robot interface timing with a loopback prototype\054 reporting p50\054 p95\054 p99 and worst\055case latency under load \050PR02\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 51 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Joshua) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 35 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(4\0565) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 35 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T11\072 Validate C4 Motion safety full\055path and stopping\055envelope behavior with swept\055volume simulation\054 braking tests and fault injection \050PR05\054 closes G3\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 35 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Joshua) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 19 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(5) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 19 cm
+q
+BT
+1 0 0 1 0 2 Tm
+10 TL
+/F2 8 Tf
+0 0 0 rg
+(Physical trial) Tj
+/F1 8 Tf
+( \050P5\051) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 29 cm
+Q
+q
+1 0 0 1 4 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(5\0561) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 47.2 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T12\072 Test a physical trial of at least 100 control steps through C4 Motion safety and C5 Robot interface on the lab arm \050AC\05502\0561 to AC\05502\0563\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 652 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Krrish) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.6 0.6 0.6 RG
+0.4 w
+n
+0 324 m
+705.6 324 l
+S
+n
+0 0 m
+705.6 0 l
+S
+n
+0 0 m
+0 324 l
+S
+n
+705.6 0 m
+705.6 324 l
+S
+n
+0 308 m
+705.6 308 l
+S
+n
+0 292 m
+705.6 292 l
+S
+n
+0 276 m
+705.6 276 l
+S
+n
+0 250 m
+705.6 250 l
+S
+n
+0 234 m
+705.6 234 l
+S
+n
+0 218 m
+705.6 218 l
+S
+n
+0 202 m
+705.6 202 l
+S
+n
+0 186 m
+705.6 186 l
+S
+n
+0 170 m
+705.6 170 l
+S
+n
+0 154 m
+705.6 154 l
+S
+n
+0 128 m
+705.6 128 l
+S
+n
+0 112 m
+705.6 112 l
+S
+n
+0 96 m
+705.6 96 l
+S
+n
+0 80 m
+705.6 80 l
+S
+n
+0 64 m
+705.6 64 l
+S
+n
+0 48 m
+705.6 48 l
+S
+n
+0 32 m
+705.6 32 l
+S
+n
+0 16 m
+705.6 16 l
+S
+n
+43.2 0 m
+43.2 324 l
+S
+n
+648 0 m
+648 324 l
+S
+Q
+Q
+Q
+Q
+
+endstream
+endobj
+22 0 obj
+<<
+/Contents 23 0 R
+/MediaBox [ 0.0 0.0 841.889764 595.275591 ]
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/CropBox [ 0.0 0.0 841.889764 595.275591 ]
+/TrimBox [ 0.0 0.0 841.889764 595.275591 ]
+/BleedBox [ 0.0 0.0 841.889764 595.275591 ]
+/ArtBox [ 0.0 0.0 841.889764 595.275591 ]
+/Parent 2 0 R
+>>
+endobj
+23 0 obj
+<<
+/Length 11282
+>>
+stream
+q
+0.97267253 0.0 0.0 0.97267253 35.7665586 0.0 cm
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+q
+BT
+/F1 8 Tf
+9.6 TL
+ET
+0 0 0 rg
+BT
+1 0 0 1 43.2 28.8 Tm
+(World Action Models for Cross Embodiment Robot Control \174 Assignment 8 \174 Joshua Jerin and Krrish Thakku Suresh) Tj
+T*
+ET
+BT
+1 0 0 1 723.448 28.8 Tm
+(Page 8) Tj
+T*
+ET
+Q
+q
+1 0 0 1 49.2 547.4 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 15 Tf
+19 TL
+(6\056 Risk Register) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 516.4 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 15.5 Tm
+/F1 9.5 Tf
+12.5 TL
+-0.005589 Tw
+(Risks draw on the gaps \050G1\226G4\051 and review findings \050PR02\054 PR05\051 in D2\056 High\055impact schedule risks are listed beside their tasks in Table 1\056 For R4\054 the advisor has) Tj
+T*
+0 Tw
+(indicated that a simulation\055only result is acceptable\054 which is why its impact is rated low\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 49.2 512.4 cm
+Q
+q
+1 0 0 1 44.28 228.4 cm
+q
+0.901961 0.901961 0.901961 rg
+n
+0 284 703.44 -16 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 4 271 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(ID) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 29.2 271 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Category) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 76 271 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Risk) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 234.4 271 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Likelihood) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 286.24 271 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Impact) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 325.84 271 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Strategy) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 369.04 271 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Mitigation) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 516.64 271 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Owner) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 552.64 271 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Trigger) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 667.84 271 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F2 8 Tf
+10 TL
+(Tasks) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 255 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(R1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 29.2 255 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Technical) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 76 245 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Model\054 robot\054 driver or action\055adapter) Tj
+T*
+(choice \050G1\051 is not settled in time\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 234.4 255 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Medium) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 286.24 255 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(High) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 325.84 255 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Reduce) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 369.04 235 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(If we haven\222t decided on a model by) Tj
+T*
+(early December\054 we\222ll go with whatever) Tj
+T*
+(the group leans toward\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 516.64 255 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Both) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 552.64 235 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(A meeting with Tri passes and) Tj
+T*
+(we still haven\222t gotten) Tj
+T*
+(approval from Tri\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 667.84 255 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 219 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(R2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 29.2 219 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Technical) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 76 199 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(Chosen model does not fit available GPU) Tj
+T*
+(memory or misses the 30 ms inference) Tj
+T*
+(budget \050NF03\054 NF08\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 234.4 219 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(High) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 286.24 219 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(High) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 325.84 219 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Avoid) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 369.04 199 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(Before finalizing the model in T1\054 we\222ll) Tj
+T*
+(check its inference speed\056 If it doesn\222t) Tj
+T*
+(fit\054 we\222ll pick a smaller model\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 516.64 219 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Both) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 552.64 209 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(The model hits a memory) Tj
+T*
+(crash when we run it\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 667.84 219 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T4\054 T10) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 183 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(R3) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 29.2 183 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Technical) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 76 173 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Heartbeat and command\055expiry margins) Tj
+T*
+(fail under realistic load \050PR02\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 234.4 183 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(High) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 286.24 183 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Medium) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 325.84 183 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Reduce) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 369.04 173 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Change the timing limits with Tri\222s) Tj
+T*
+(approval\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 516.64 183 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Both) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 552.64 163 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(The loopback test shows) Tj
+T*
+(latency over 40 ms\054 nearing) Tj
+T*
+(the 50 ms command limit\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 667.84 183 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T10) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 147 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(R4) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 29.2 147 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Technical) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 76 127 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(Full\055path and stopping\055envelope safety) Tj
+T*
+(\050G3\051 cannot be shown\054 keeping hardware) Tj
+T*
+(disabled\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 234.4 147 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Medium) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 286.24 147 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Low) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 325.84 147 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Accept) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 369.04 147 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Demo in simulation only\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 516.64 147 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Both) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 552.64 137 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Hardware setup won\222t be) Tj
+T*
+(ready in time\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 667.84 137 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(T11\054) Tj
+T*
+(T12) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 111 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(R5) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 29.2 111 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Team) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 76 91 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(Exam weeks\054 winter break and other) Tj
+T*
+(commitments reduce a two\055person team\222s) Tj
+T*
+(capacity\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 234.4 111 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Medium) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 286.24 111 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Low) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 325.84 111 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Avoid) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 369.04 101 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Besides blocking out breaks in the) Tj
+T*
+(timeline\054 we\222ll check in weekly\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 516.64 111 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Both) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 552.64 101 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(A week goes by with less than) Tj
+T*
+(6 hours spent\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 667.84 111 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(All) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 75 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(R6) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 29.2 75 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Team) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 76 55 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 22 Tm
+/F1 8 Tf
+10 TL
+(Effort concentrates on one member\054) Tj
+T*
+(delaying the components that member) Tj
+T*
+(owns\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 234.4 75 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Medium) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 286.24 75 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(High) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 325.84 75 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Avoid) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 369.04 65 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+-0.052444 Tw
+(If one of us falls behind\054 we\222ll pair up on) Tj
+T*
+0 Tw
+(the task\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 516.64 75 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Both) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 552.64 65 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(One person\222s hours run 30\045) Tj
+T*
+(over expected\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 667.84 75 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(All) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 39 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(R7) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 29.2 39 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(External) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 76 29 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Lab\054 robot arm or GPU\055cluster access\054 or) Tj
+T*
+(advisor safety approval\054 is delayed\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 234.4 39 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(High) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 286.24 39 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(High) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 325.84 39 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Accept) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 369.04 39 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Have a backup GPU\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 516.64 39 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Both) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 552.64 29 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Access is 3 days behind when) Tj
+T*
+(we need it\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 667.84 39 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T3\054 T12) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 4 13 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(R8) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 29.2 13 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(External) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 76 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Privacy procedure approval \050G4\051 delays) Tj
+T*
+(demonstration collection\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 234.4 13 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Low) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 286.24 13 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Low) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 325.84 13 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Reduce) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 369.04 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(Record demonstrations without people) Tj
+T*
+(in frame\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 516.64 13 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(Both) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 552.64 3 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 12 Tm
+/F1 8 Tf
+10 TL
+(No approval by the time T3) Tj
+T*
+(starts \050Nov 17\051\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 667.84 13 cm
+q
+0 0 0 rg
+BT
+1 0 0 1 0 2 Tm
+/F1 8 Tf
+10 TL
+(T3) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.6 0.6 0.6 RG
+0.4 w
+n
+0 284 m
+703.44 284 l
+S
+n
+0 0 m
+703.44 0 l
+S
+n
+0 0 m
+0 284 l
+S
+n
+703.44 0 m
+703.44 284 l
+S
+n
+0 268 m
+703.44 268 l
+S
+n
+0 232 m
+703.44 232 l
+S
+n
+0 196 m
+703.44 196 l
+S
+n
+0 160 m
+703.44 160 l
+S
+n
+0 124 m
+703.44 124 l
+S
+n
+0 88 m
+703.44 88 l
+S
+n
+0 52 m
+703.44 52 l
+S
+n
+0 26 m
+703.44 26 l
+S
+n
+25.2 0 m
+25.2 284 l
+S
+n
+72 0 m
+72 284 l
+S
+n
+230.4 0 m
+230.4 284 l
+S
+n
+282.24 0 m
+282.24 284 l
+S
+n
+321.84 0 m
+321.84 284 l
+S
+n
+365.04 0 m
+365.04 284 l
+S
+n
+512.64 0 m
+512.64 284 l
+S
+n
+548.64 0 m
+548.64 284 l
+S
+n
+663.84 0 m
+663.84 284 l
+S
+Q
+Q
+Q
+Q
+
+endstream
+endobj
+xref
+0 24
+0000000000 65535 f 
+0000000015 00000 n 
+0000000420 00000 n 
+0000000528 00000 n 
+0000000577 00000 n 
+0000000956 00000 n 
+0000006837 00000 n 
+0000006888 00000 n 
+0000006995 00000 n 
+0000007107 00000 n 
+0000007216 00000 n 
+0000007597 00000 n 
+0000019808 00000 n 
+0000020189 00000 n 
+0000035805 00000 n 
+0000036186 00000 n 
+0000046277 00000 n 
+0000046658 00000 n 
+0000053324 00000 n 
+0000053705 00000 n 
+0000064375 00000 n 
+0000064756 00000 n 
+0000072629 00000 n 
+0000073010 00000 n 
+trailer
+<<
+/Size 24
+/Root 3 0 R
+/Info 1 0 R
+>>
+startxref
+84346
+%%EOF
